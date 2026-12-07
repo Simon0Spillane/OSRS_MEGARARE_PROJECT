@@ -72,7 +72,7 @@ Open `Mega_Rares_Comp.ipynb` and run all cells.
 
 | File | Description |
 |---|---|
-| `Mega_Rares_Comp.ipynb` | Main analysis notebook |
+| `Mega_Rares_Project.ipynb` | Main analysis notebook |
 | `Update Finder.ipynb` | Collects raid-related updates from the OSRS Wiki |
 | `All_Mega_Price_Hist.csv` | Combined price history for all items |
 | `Mega_Change_Percent.csv` | 14-day and 60-day % change around each update |
