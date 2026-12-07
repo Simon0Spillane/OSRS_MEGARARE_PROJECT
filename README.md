@@ -1,40 +1,85 @@
-# OSRS_MEGARARE_PROJECT
-Information Science Project on Old School Runescape Items  
+# OSRS Megarare Project
+
+Information Science Project on Old School RuneScape (OSRS)
 by Simon Spillane
 
-## Question: 
-Data analysis project looking at the historical price and volume of OLD School Runescape (OSRS) Megarares using data from OSRS Wiki API. The goal is to compare historical market trends with game updates to discover correlations between price/volume fluctuations over time. 
+| Item |Item ID| Raid | Added |
+|---|---|---|---|
+| Twisted bow |20997| Chambers of Xeric (CoX) | 5 Jan 2017 |
+| Scythe of vitur |22486| Theatre of Blood (ToB) | 7 Jun 2018 |
+| Tumeken's shadow |27277| Tombs of Amascut (ToA) | 24 Aug 2022 |
+| Obligator |34717| The Fractured Archive (TFA) | 20 Oct 2026 |
 
-## Data: 
+## Questions
 
-Using the [Weird Gloop](https://runescape.wiki/w/Application_programming_interface) Grand Exchange history API.
+1. What type of update has the biggest impact on Megarare prices?
+2. Is it better to sell before or after an update?
+3. What recommendations can be given to players looking to maximize their value?
 
-- **Source:** Weird Gloop exchange history endpoint (`/exchange/history/osrs/all`)
-- **Snapshot:** data is roughly one week old
-- **Coverage:** historic price data for all four items
-- **In progress:** a cleaned table of game updates that mention each item
-  
-So far, each item's plot includes a vertical line marking when others were added to the game. The next step is a cleaned list of every game update that mentions these items, so price changes can be tied to updates.
+## Why it matters
 
-## Items
+Video game economies represent real-world monetary value. Using the in-game bond system for comparison, 1 billion gold is worth roughly $800, and farming that amount can take anywhere from 100 to 400 hours of play. Knowing how updates move prices helps players understand the economy and save time and money.
 
-| Item | Item ID | Added to game |
-|------|---------|---------------|
-| Twisted bow | `20997` | <!-- TODO --> |
-| Scythe of Vitur | `22486` | <!-- TODO --> |
-| Tumeken's Shadow | `27277` | <!-- TODO --> |
-| Obligator | `34717` | <!-- TODO --> |
+## Data
 
+- **Prices:** daily Grand Exchange price history for each item from the [Weird Gloop API](https://api.weirdgloop.org/).
+- **Updates:** Raid blogs, polls, and releases from the [OSRS Wiki](https://oldschool.runescape.wiki/w/Category:Dates_in_RuneScape), collected with `Update Finder.ipynb` and cleaned by hand.
 
 ## Methods
 
-- **Python** with `requests` for API calls and `pandas` for cleaning and analysis
-- Data from the Reldo Wiki Archive
-- Prices plotted on line graphs with indicator for game updates
-- Eventually there will be one color per item for easy comparison
+1. **Data Gathering:** download each item's price history and combine it into one table.
+   - Python with requests for API calls and pandas for cleaning and analysis
+     
+3. **Data Cleaning:**
+   - Organized Updates by type as: Raid Release, Rewards Poll, Rewards Blog or "Other"
+   - Created 14 and 60 day price windows to measure changes in price
+   - These windows are set to not overlap prioritizing Raids>Polls>Blogs>Other
+  
+   - Removed Tumeken's shadow's 300M placeholder price from before its release
+   - Averaged the price to one value per item per day post Oct 2026
+   - An item's first 90 days were not accounted for as the initial price is too volatile
 
 ## Visualizations
 
-TBD
+- **Heatmap:** 14-day and 60-day % change for each item around each update, in date order.
+- **Update type summary:** average size of the price change for each type of update.
+- **Trends that held:** updates where the 14-day and 60-day changes went the same direction.
+- **Full price history:** one panel per item, with update lines colored by the raid's megarare. Line style shows the update type.
+- **60-day charts:** a close-up of an item's price around the raid releases, and around each item's biggest gain and loss.
 
-## Findings:  
+## Key findings
+
+See the Conclusions section of the notebook for the full discussion.
+
+- Within 60 days, raid releases had the largest average price change, followed by rewards polls and then rewards blogs. Other raid updates, such as balance changes, also had sizable effects.
+- The ToA release had the biggest single impact: the Scythe of vitur's average price fell 33% over the following 60 days.
+- The Twisted bow held or gained value at most updates. The Scythe and Shadow saw larger swings.
+- Long-term price trends are not explained by raid updates alone.
+
+## Limitations
+
+- **Small sample:** only three raid cycles, and only the Twisted bow existed during ToB.
+- **TFA is recent:** its release does not yet have a complete 60-day window.
+- **Window lengths:** they were chosen by judgment, not statistically.
+- **No baseline:** there is no comparison for how much prices move without updates.
+- **Price data:** it comes from the GE guide price, and person-to-person trades are not included.
+- **Other factors:** item sinks, GE tax, non-raid content and lateral progression also affect prices.
+
+## How to run
+
+Open `Mega_Rares_Comp.ipynb` and run all cells.
+
+### Files
+
+| File | Description |
+|---|---|
+| `Mega_Rares_Comp.ipynb` | Main analysis notebook |
+| `Update Finder.ipynb` | Collects raid-related updates from the OSRS Wiki |
+| `All_Mega_Price_Hist.csv` | Combined price history for all items |
+| `Mega_Change_Percent.csv` | 14-day and 60-day % change around each update |
+
+## Acknowledgements
+
+- Claude (Anthropic) was used to help with visualization formatting and code cleanup.
+- Old School RuneScape is a trademark of Jagex Ltd. This project is not affiliated with Jagex.
+
