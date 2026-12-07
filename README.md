@@ -3,6 +3,11 @@
 Information Science Project on Old School RuneScape (OSRS)
 by Simon Spillane
 
+
+[Main Notebook](https://github.com/Simon0Spillane/OSRS_MEGARARE_PROJECT/blob/main/Mega_Rares_Project.ipynb)
+[Proposal](https://github.com/Simon0Spillane/OSRS_MEGARARE_PROJECT/blob/main/Osrs%20Project%20Proposal.pdf)
+[Report](https://github.com/Simon0Spillane/OSRS_MEGARARE_PROJECT/blob/main/report.md)
+
 ## Megarares
 | Item |Item ID| Raid | Added |
 |---|---|---|---|
