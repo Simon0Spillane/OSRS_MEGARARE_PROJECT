@@ -4,7 +4,8 @@ Information Science Project on Old School RuneScape (OSRS)
 by Simon Spillane
 
 - [Proposal](https://github.com/Simon0Spillane/OSRS_MEGARARE_PROJECT/blob/main/Osrs%20Project%20Proposal.pdf)
-- [Main Notebook](https://github.com/Simon0Spillane/OSRS_MEGARARE_PROJECT/blob/main/Mega_Rares_Project.ipynb)
+- [Main Project Notebook](https://github.com/Simon0Spillane/OSRS_MEGARARE_PROJECT/blob/main/Mega_Rares_Project.ipynb)
+- [Update Finder Notebook](https://github.com/Simon0Spillane/OSRS_MEGARARE_PROJECT/blob/main/Update%20Finder.ipynb)
 - [Report](https://github.com/Simon0Spillane/OSRS_MEGARARE_PROJECT/blob/main/report.md)
 
 ## Megarares
