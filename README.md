@@ -83,6 +83,7 @@ Open `Mega_Rares_Comp.ipynb` and run all cells.
 |Weird Gloop |[Terms of Serivce](https://weirdgloop.org/terms/)|
 |Runescape Wiki| [Acceptable Use Policy](https://runescape.wiki/w/RuneScape:Real-time_Prices#Acceptable_use_policy)|
 |OSRS |[Robots.txt](https://oldschool.runescape.wiki/robots.txt)|
+
 All price data is public and does not contain personal user information.
 
 ## Acknowledgements
