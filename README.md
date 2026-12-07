@@ -77,6 +77,13 @@ Open `Mega_Rares_Comp.ipynb` and run all cells.
 | `All_Mega_Price_Hist.csv` | Combined price history for all items |
 | `Mega_Change_Percent.csv` | 14-day and 60-day % change around each update |
 
+## Ethics
+
+Weird Gloop [Terms of Serivce](https://weirdgloop.org/terms/)
+Runescape Wiki [Acceptable Use Policy](https://runescape.wiki/w/RuneScape:Real-time_Prices#Acceptable_use_policy)
+OSRS [Robots.txt](https://oldschool.runescape.wiki/robots.txt)
+All price data is public and does not contain personal user information.
+
 ## Acknowledgements
 
 - Claude (Anthropic) was used to help with visualization formatting and code cleanup.
