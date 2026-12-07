@@ -3,6 +3,7 @@
 Information Science Project on Old School RuneScape (OSRS)
 by Simon Spillane
 
+## Megarares
 | Item |Item ID| Raid | Added |
 |---|---|---|---|
 | Twisted bow |20997| Chambers of Xeric (CoX) | 5 Jan 2017 |
@@ -31,7 +32,7 @@ Video game economies represent real-world monetary value. Using the in-game bond
    - Python with requests for API calls and pandas for cleaning and analysis
      
 3. **Data Cleaning:**
-   - Organized Updates by type as: Raid Release, Rewards Poll, Rewards Blog or "Other"
+   - Organized Updates by type as: Raid Release, Rewards Poll, Rewards Blog, or "Other"
    - Created 14 and 60 day price windows to measure changes in price
    - These windows are set to not overlap prioritizing Raids>Polls>Blogs>Other
   
@@ -44,17 +45,15 @@ Video game economies represent real-world monetary value. Using the in-game bond
 - **Heatmap:** 14-day and 60-day % change for each item around each update, in date order.
 - **Update type summary:** average size of the price change for each type of update.
 - **Trends that held:** updates where the 14-day and 60-day changes went the same direction.
-- **Full price history:** one panel per item, with update lines colored by the raid's megarare. Line style shows the update type.
+- **Full price history:** Price history with vlines showing the update type.
 - **60-day charts:** a close-up of an item's price around the raid releases, and around each item's biggest gain and loss.
 
-## Key findings
-
-See the Conclusions section of the notebook for the full discussion.
+## Findings
 
 - Within 60 days, raid releases had the largest average price change, followed by rewards polls and then rewards blogs. Other raid updates, such as balance changes, also had sizable effects.
 - The ToA release had the biggest single impact: the Scythe of vitur's average price fell 33% over the following 60 days.
 - The Twisted bow held or gained value at most updates. The Scythe and Shadow saw larger swings.
-- Long-term price trends are not explained by raid updates alone.
+- Long-term price trends are not only due to these updates and should be looked at as one part of a greater whole.
 
 ## Limitations
 
