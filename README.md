@@ -50,7 +50,7 @@ Video game economies represent real-world monetary value. Using the in-game bond
 
 ## Findings
 
-- Within 60 days, raid releases had the largest average price change, followed by rewards polls and then rewards blogs. Other raid updates, such as balance changes, also had sizable effects.
+- Within 60 days, raid releases had the largest average price change, followed by reward polls, and reward blogs. Other raid updates, such as balance changes, also had sizable effects, but were less predictable.
 - The ToA release had the biggest single impact: the Scythe of vitur's average price fell 33% over the following 60 days.
 - The Twisted bow held or gained value at most updates. The Scythe and Shadow saw larger swings.
 - Long-term price trends are not only due to these updates and should be looked at as one part of a greater whole.
