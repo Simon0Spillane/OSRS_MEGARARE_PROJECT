@@ -71,7 +71,7 @@ Video game economies represent real-world monetary value. Using the in-game bond
 
 ## How to run
 
-Open `Mega_Rares_Comp.ipynb` and run all cells.
+Open `Mega_Rares_Project.ipynb` and run all cells.
 
 ### Files
 
