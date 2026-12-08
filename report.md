@@ -165,7 +165,7 @@ At the time of my notebook’s creation, the TFA release was only about seven we
 
 Below is the full price history for these items:
 
-![Full price history for each megarare with update lines](Images/Full_History.png)
+![Full price history for each megarare with update lines](Images/Full_Price_History.png)
 
 Keep an eye on the time scale when looking at these charts; they are listed in order of release. The clarity isn’t great for longer timeframes, but the more we zoom in on the price data, the better it looks.
 
