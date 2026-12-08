@@ -129,7 +129,7 @@ This table supported my hypothesis that raid releases would have the biggest imp
 
 Below is a heatmap of the % change in price surrounding each update:
 
-![Heatmap of the 14-day and 60-day % change around updates at least 60 days apart](Images/Heatmap.png)
+![Heatmap of the 14-day and 60-day % change around updates at least 60 days apart](Images/heatmap.png)
 
 The heatmap has one row per update (oldest at the top), using the updates at least 60 days apart. The left side shows the first 14 days and the right side shows 60 days. Main updates are labeled in their raid’s color, and other updates are labeled in black.
 
