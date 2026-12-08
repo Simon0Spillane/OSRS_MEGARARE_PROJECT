@@ -237,4 +237,4 @@ While I wouldn’t say these items return to baseline, they do seem to follow lo
 
 - **Window lengths.** The 14 and 60 day windows were chosen based on my judgement rather than a concrete statistical reason, so other windows might give better results.
 
-Claude was used to format this document for readability.
+Claude was used to convert this document to markdown. 
