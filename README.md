@@ -6,7 +6,7 @@ by Simon Spillane
 - [Proposal](https://github.com/Simon0Spillane/OSRS_MEGARARE_PROJECT/blob/main/Osrs%20Project%20Proposal.pdf)
 - [Main Project Notebook](https://github.com/Simon0Spillane/OSRS_MEGARARE_PROJECT/blob/main/Mega_Rares_Project.ipynb)
 - [Update Finder Notebook](https://github.com/Simon0Spillane/OSRS_MEGARARE_PROJECT/blob/main/Update%20Finder.ipynb)
-- [Report]((https://github.com/Simon0Spillane/OSRS_MEGARARE_PROJECT/blob/main/report.pdf))
+- [Report](https://github.com/Simon0Spillane/OSRS_MEGARARE_PROJECT/blob/main/report.pdf)
 
 ## Megarares
 | Item |Item ID| Raid | Added |
