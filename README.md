@@ -46,11 +46,14 @@ Video game economies represent real-world monetary value. Using the in-game bond
    - An item's first 90 days were not accounted for as the initial price is too volatile
 
 ## Visualizations
-
-- **Heatmap:** 14-day and 60-day % change for each item around each update, in date order.
-- **Update type summary:** average size of the price change for each type of update.
-- **Trends that held:** updates where the 14-day and 60-day changes went the same direction.
 - **Full price history:** Price history with vlines showing the update type.
+![Full price history for each megarare with update lines](Images/Full_Price_History.png)
+- **Heatmap:** 14-day and 60-day % change for each item around each update, in date order.
+![Heatmap of the 14-day and 60-day % change around updates at least 60 days apart](Images/heatmap.png)
+- **Update type summary:** average size of the price change for each type of update.
+![Scythe of vitur around the ToA release](Images/Scythe_ToA_release__Shadow_.png)
+- **Trends that held:** updates where the 14-day and 60-day changes went the same direction.
+![Updates where the price trend held from 14 to 60 days](Images/Trends.png)
 - **60-day charts:** a close-up of an item's price around the raid releases, and around each item's biggest gain and loss.
 
 ## Findings
